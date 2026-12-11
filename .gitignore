@@ -1,0 +1,6 @@
+.env
+.dockerignore
+__pycache__
+.venv
+venv
+
